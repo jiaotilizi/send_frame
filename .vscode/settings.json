@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "getopt.h": "c",
+        "iphlpapi.h": "c",
+        "winsock2.h": "c"
+    }
+}
