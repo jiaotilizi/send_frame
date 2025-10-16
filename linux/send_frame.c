@@ -56,9 +56,9 @@
 #define OPTPARSE_API static
 #include "getopt.h"
 
-/* windows: 100Mbps: 113U, 10Mbps: 1220U  */
+/* windows: 100Mbps: 120U, 10Mbps: 1220U  */
 #define TX_INTERVAL_US_IN_10M   (1220U)
-#define TX_INTERVAL_US_IN_100M  (113U)
+#define TX_INTERVAL_US_IN_100M  (120U)
 #define TX_INTERVAL_US_IN_1000M (0U)
 #elif defined(__linux__)
 #include <pcap.h>
